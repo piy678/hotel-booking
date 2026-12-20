@@ -1,0 +1,36 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+  <html>
+ <head>
+  <title>News schreiben</title>
+  <link rel="stylesheet" href="css/main.css">
+  </head>
+  <body>
+  <form action="newsneu.php" method="post">
+          <table id="news_tab">
+            <tr>
+              <td>Betreff</td>
+              <td>Eintrag</td>
+            </tr>
+            <tr>
+              <td id="input"><input type="text" name="betreff" id="inputarea" maxlength="30"></td>
+              <td id="textarea" rowspan="3"><textarea name="text" id="area" cols="40" rows="10" ></textarea></td>
+            </tr>
+            <tr>
+              <td>Absender</td>
+            </tr>
+           <tr>
+              <td id="verfasser"><p id="verfasserradio"><input type="radio" name="verfasser" value="Webmaster" checked>Webmaster<br>
+                                 <input type="radio" name="verfasser" value="Max Mustermann">Max Mustermann<br>
+                               <input type="radio" name="verfasser" value="Gerold Gelb">Gerold Gelb<br>
+                               <input type="radio" name="verfasser" value="Rosa Rot">Rosa Rot</p>
+            </td>
+           </tr>
+           <tr>
+           <td id="button1"><input type="submit" name="submit" value="News eintragen"></td>
+            <td id="button2"><input type="reset" name="reset" value="Abbrechen"></td>
+           </tr>
+         </table>
+</form><br>
+<div id="info">Info: Lassen Sie den Betreff und das Textfeld frei, um den Inhalt der Textdatei zu löschen</div>
+</body>
+</html>

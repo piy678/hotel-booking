@@ -1,0 +1,7 @@
+dbaccess.php
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.zip
+127_0_0_1.sql

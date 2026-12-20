@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hilfe</title>
+     <!-- Bootstrap CSS -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+   <style>
+   nav {
+            background-color:  rgba(141, 109, 29, 0.8); /* Dunkler Hintergrund */
+            padding: 10px 0; /* Abstand um die Links */
+            text-align: center; /* Zentrierte Links */
+        }
+        html, body {
+    margin-top: 0;
+    padding-top: 0;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+header{
+    font-size: 10px;
+    background-color: rgba(141, 109, 29, 0.8);
+
+}
+
+h2, h3 {
+    font-size: 17px;
+}
+p {
+    font-size: 14px;
+}
+    </style>
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-secondary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.php">
+                <img src="logo.webp" alt="Logo" style="height: 40px; margin-right: 10px;">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggleContent"
+                aria-controls="navbarToggleContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarToggleContent">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a href="registration_Pinar_Yalcin_Fazlioska_Enesa.html" class="nav-link">Registrierung</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login_Pinar_Yalcin_Fazlioska_Enesa.html" class="nav-link">Login</a>
+                    </li>
+                    <li id="profile-link" class="hidden"><a href="profil.php">Profil</a></li>
+
+                    <li id="logout-link" class="hidden"><a href="logout.php" onclick="logout()">Logout</a></li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header>
+        <h1>Hilfe und Unterstützung</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Allgemeine Informationen</h2>
+            <p>Diese Seite bietet Unterstützung für die Nutzung unserer Webseite und Dienstleistungen.</p>
+        </section>
+
+        <section>
+            <h2>Häufig gestellte Fragen (FAQ)</h2>
+            <article>
+                <h3>Wie kann ich ein Konto erstellen?</h3>
+                <p>Um ein Konto zu erstellen, klicken Sie auf "Registrieren" und folgen Sie den Anweisungen.</p>
+            </article>
+            <article>
+                <h3>Wie kann ich eine Bestellung aufgeben?</h3>
+                <p>Um eine Reservierung vorzunehmen, wählen Sie Ihr Wunschhotel, geben Sie das Anreise- und Abreisedatum ein und folgen Sie den Anweisungen auf der Buchungsseite.</p>
+            </article>
+            <article>
+                <h3>Kann ich mehrere Zimmer gleichzeitig buchen?</h3>
+                <p>Ja, Sie können mehrere Zimmer gleichzeitig buchen, indem Sie die gewünschte Anzahl an Zimmern im Buchungsformular auswählen.
+                </p>
+            </article>
+            <article>
+                <h3>Wie kann ich meine Reservierung stornieren?</h3>
+                <p>Ja, Sie können mehrere Zimmer gleichzeitig buchen, indem Sie die gewünschte Anzahl an Zimmern im Buchungsformular auswählen.
+                </p>
+            </article>
+            <article>
+                <h3>Gibt es Parkplätze am Hotel?</h3>
+                <p> Ja. In der Reservierung finden Sie Informationen zu eventuellen Gebühren.
+                </p>
+            </article>
+            <article>
+                <h3>Wann kann ich einchecken und auschecken?</h3>
+                <p> Die Standard-Check-in-Zeit ist ab 15:00 Uhr und der Check-out bis 11:00 Uhr. Diese Zeiten können je nach Hotel variieren.
+                </p>
+            </article>
+            <article>
+                <h3>Was benötige ich beim Check-in?</h3>
+                <p> Bringen Sie Ihre Buchungsbestätigung und einen gültigen Ausweis oder Reisepass mit.
+                </p>
+            </article>
+        </section>
+
+        <section>
+            <h2>Kontakt für Unterstützung</h2>
+            <p>Wenn Sie weitere Unterstützung benötigen, können Sie uns unter folgenden Kontaktdaten erreichen:</p>
+            <p>Telefon: <a href="tel:01234-56789">01234-56789</a><br>
+               E-Mail: <a href="mailto:support@viennalux.at">support@viennalux.at</a></p>
+        </section>
+    </main>
+    <footer class="bg-secondary text-white text-center p-3">
+<p>
+    <a href="HilfeSeite_Pinar_Yalcin_Fazlioska_Enesa.html" class="text-white">Hilfe</a> |
+    <a href="Impressum_Pinar_Yalcin_Enesa_Fazlioska.html" class="text-white">Impressum</a> |
+    <a href="news.php" class="text-white">News</a>
+        </p>
+    <p>&copy; 2025 ViennaLux GmbH. Alle Rechte vorbehalten.</p>
+</footer>
+   
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            fetch("status.php")
+                .then(response => response.json())
+                .then(data => {
+                    const nav = document.querySelector("nav .navbar-nav");
+                    nav.innerHTML = ""; // Bestehende Navigation löschen
+        
+                    if (data.loggedIn) {
+                        // Benutzer ist eingeloggt
+                        nav.innerHTML = `
+                            <li class="nav-item">
+                                <a class="nav-link" href="profil.php">Profil (${data.username})</a>
+                            </li>
+                             <li class="nav-item">
+                                <a class="nav-link" href="reservations.php">Reservieren</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="logout.php">Logout</a>
+                            </li>
+                        `;
+                    } else {
+                        // Benutzer ist nicht eingeloggt
+                        nav.innerHTML = `
+                            <li class="nav-item">
+                                <a class="nav-link" href="login_Pinar_Yalcin_Fazlioska_Enesa.html">Login</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="registration_Pinar_Yalcin_Fazlioska_Enesa.html">Registrierung</a>
+                            </li>
+                        `;
+                    }
+                });
+        });
+        </script>
+</body>
+</html>
+

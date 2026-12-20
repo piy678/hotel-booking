@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Startseite</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background-color: #f8f9fa; /* Hintergrundfarbe */
+        }
+
+        html,
+        body {
+            min-height: 100%;
+            height: 100%; /* Ganze Seite einnehmen */
+            margin: 0;
+            padding: 0;
+            /* Verhindert, dass der Body kleiner als der Viewport wird */
+        }
+
+        header,
+        nav {
+            width: 100%;
+            background-color: #8d6d1d; /* Dunkler Hintergrund für den Header */
+            color: white;
+        }
+
+        header h1 {
+            font-size: 4em;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        main {
+            display: flex;
+            flex-direction: column; /* Inhalt bleibt vertikal angeordnet */
+            justify-content: center; /* Zentriert den Inhalt vertikal */
+            align-items: center; /* Zentriert den Inhalt horizontal */
+            width: 100%; /* Vollständige Breite */
+            margin: 0 auto; /* Zentriert das Element horizontal */
+            text-align: center;
+            font-size: 17px;
+            z-index: 1;
+        }
+
+        .welcome-text {
+            font-size: 1.5em;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .welcome-line {
+            width: 100%;
+            max-width: 600px;
+            height: 2px;
+            background-color: #8d6d1d;
+            margin: 10px auto;
+        }
+
+        footer {
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+        }
+.carousel-caption {
+    position: absolute;
+    z-index: 10;
+}
+
+        .carousel-inner img {
+    width: 100%; /* Nimmt die gesamte Breite der Seite ein */
+    height: 100vh; /* Nimmt die gesamte Höhe des Viewports ein */
+    object-fit: cover; /* Beschneidet das Bild, um Verzerrung zu vermeiden */
+}
+
+.carousel {
+    width: 100%; /* Vollständige Breite des Bildschirms */
+    height: 100vh; /* Vollständige Höhe des Bildschirms */
+}
+
+main {
+    padding: 0; /* Entfernt zusätzlichen Abstand */
+}
+
+    </style>
+</head>
+
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container-fluid">
+            <!-- Logo und Seitentitel -->
+            <a class="navbar-brand" href="Startseite_Pinar_Yalcin_Fazlioska_Enesa.html">
+                <img src="84e03a8d-420c-439f-b282-caad07eed349.webp" alt="Logo" style="height: 40px; margin-right: 10px;">
+            </a>
+
+            <!-- Burger-Menü für mobile Geräte -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigationslinks -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <!-- Link-Liste linksbündig -->
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="HilfeSeite_Pinar_Yalcin_Fazlioska_Enesa.html">
+                            <i class="fas fa-question-circle"></i> Hilfe
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Impressum_Pinar_Yalcin_Enesa_Fazlioska.html">
+                            <i class="fas fa-info-circle"></i> Impressum
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="reservation.php">
+                            <i class="fas fa-info-circle"></i> Reservierung
+                        </a>
+                    </li>
+                </ul>
+                <!-- Link-Liste rechtsbündig -->
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="news.html">
+                            <i class="fas fa-sign-in-alt"></i> News
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="registration_Pinar_Yalcin_Fazlioska_Enesa.html">
+                            <i class="fas fa-user-plus"></i> Registrierung
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="login_Pinar_Yalcin_Fazlioska_Enesa.html">
+                            <i class="fas fa-sign-in-alt"></i> Login
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header>
+        <h1>ViennaLux</h1>
+    </header>
+
+    <main>
+        <div class="welcome-text">Willkommen!</div>
+        <div class="welcome-line"></div>
+        <p>Erleben Sie den Luxus und Komfort, den ViennaLux bietet. 
+            Stöbern Sie durch unsere Angebote und entdecken Sie Ihre nächste unvergessliche Reise.</p>
+
+            <div id="demo" class="carousel slide" data-bs-ride="carousel">
+                <!-- Indicators -->
+                <ul class="carousel-indicators">
+                    <li data-bs-target="#demo" data-bs-slide-to="0" class="active"></li>
+                    <li data-bs-target="#demo" data-bs-slide-to="1"></li>
+                    <li data-bs-target="#demo" data-bs-slide-to="2"></li>
+                </ul>
+            
+                <!-- The slideshow -->
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="_lobby-hoxton-jp-immobilien.jpg" alt="Eingang">
+                        <div class="carousel-caption ">
+                            <h5>Willkommen im ViennaLux</h5>
+                            <p>Erleben Sie den Luxus unserer einzigartigen Lobby.</p>
+                            <a href="reservation.php" class="btn btn-primary">Jetzt buchen</a>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="zimmer-standard-07-h2-hotel-wien-schoenbrunn-2400x1349.jpg" alt="Zimmer">
+                        <div class="carousel-caption">
+                            <h5>Komfortable Zimmer</h5>
+                            <p>Entspannen Sie in unseren luxuriösen und modernen Zimmern.</p>
+                            <a href="rooms.html" class="btn btn-primary">Zimmer ansehen</a>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="fruehstueck.jpg" alt="Frühstück">
+                        <div class="carousel-caption ">
+                            <h5>Einzigartiges Frühstück</h5>
+                            <p>Starten Sie Ihren Tag mit einem köstlichen Frühstück.</p>
+                            <a href="breakfast.html" class="btn btn-primary">Mehr erfahren</a>
+                        </div>
+                    </div>
+                </div>
+            
+                <!-- Left and right controls -->
+                <a class="carousel-control-prev" href="#demo" role="button" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Vorheriges</span>
+                </a>
+                <a class="carousel-control-next" href="#demo" role="button" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Nächstes</span>
+                </a>
+            </div>
+            
+    </main>
+
+    <footer>
+        <p>&copy; 2025 ViennaLux GmbH. Alle Rechte vorbehalten.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

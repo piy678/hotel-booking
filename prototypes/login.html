@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+     <!-- Bootstrap CSS -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+
+<style>
+     /* Navigation Styling */
+     header{
+    font-size: 10px;
+}
+
+nav {
+            background-color:  rgba(141, 109, 29, 0.8); /* Dunkler Hintergrund */
+            padding: 10px 0; /* Abstand um die Links */
+            text-align: center; /* Zentrierte Links */
+        }
+        footer {
+            background-color: #333333ca;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    width: 100%;
+    box-sizing: border-box;
+    position: relative;
+}
+
+
+        html, body {
+           
+    margin: 0;
+    padding: 0;
+    height: 100%; /* Höhe des Fensters einnehmen */
+    display: flex;
+    flex-direction: column; /* Inhalt vertikal anordnen */
+
+
+            margin-top: 0;
+    padding-top: 0;
+    width: 100%;
+}
+
+        form {
+background-color: rgba(255, 255, 255, 0.218);
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+opacity: 0.8; /* 80% Deckkraft */
+    padding: 20px;
+    border-radius: 10px; /* Abgerundete Ecken */
+    width: 50%; /* Breite auf 50% der Seitenbreite setzen */
+    max-width: 500px; /* Maximale Breite, um es auf großen Bildschirmen einzuschränken */
+    min-width: 300px;
+    text-align: left;
+        }
+
+        label {/*Das <label>-Tag ist ein HTML-Tag, das verwendet wird, um eine Beschriftung für ein Formular-Steuerelement bereitzustellen, 
+            insbesondere für Eingabeelemente wie Textfelder, Kontrollkästchen, Radiobuttons usw.*/
+            font-size: 16px;
+            color: #333;
+        }
+
+        input[type="email"], input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        input[type="submit"] {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            width: 100%;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #ffcc00;
+        }
+        header{
+    font-size: 10px;
+    background-color: rgba(141, 109, 29, 0.8);
+
+}
+main {
+    flex: 1; /* Nimmt den verbleibenden Platz zwischen Header und Footer ein */
+    padding: 20px;
+    display: flex;
+    justify-content: center; /* Zentriert den Inhalt horizontal */
+    align-items: center; /* Zentriert den Inhalt vertikal */
+}
+</style>
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-secondary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.php">
+                <img src="logo.webp" alt="Logo" style="height: 40px; margin-right: 10px;">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggleContent"
+                aria-controls="navbarToggleContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarToggleContent">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a href="registration_Pinar_Yalcin_Fazlioska_Enesa.html" class="nav-link">Registrierung</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login_Pinar_Yalcin_Fazlioska_Enesa.html" class="nav-link">Login</a>
+                    </li>
+                    <li id="profile-link" class="hidden"><a href="profil.php">Profil</a></li>
+
+                    <li id="logout-link" class="hidden"><a href="logout.php" onclick="logout()">Logout</a></li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header>
+        <h1>Login</h1>
+    </header>
+
+    <main>
+        <form action="login.php" method="post">
+            <div class="form-group row">
+                <label for="email" class="col-sm-2 col-form-label">Email</label>
+                <div class="col-sm-10">
+                    <!-- Eingabefeld für E-Mail-Adresse -->
+                    <input type="email" class="form-control" id="email" name="email" placeholder="E-Mail eingeben">
+                </div>
+            </div>
+            <div class="form-group row">
+                <label for="inputPassword" class="col-sm-2 col-form-label">Password</label>
+                <div class="col-sm-10">
+                    <!-- Eingabefeld für Passwort -->
+                    <input type="password" class="form-control" id="inputPassword" name="password" placeholder="Passwort">
+                </div>
+            </div>
+            <!-- Submit-Button -->
+            <div class="form-group row">
+                <div class="col-sm-10">
+                    <button type="submit" class="btn btn-primary">Einloggen</button>
+                </div>
+            </div>
+        </form>
+    </main>
+    
+
+    <footer class="bg-secondary text-white text-center p-3">
+        <p>
+            <a href="HilfeSeite_Pinar_Yalcin_Fazlioska_Enesa.html" class="text-white">Hilfe</a> |
+            <a href="Impressum_Pinar_Yalcin_Enesa_Fazlioska.html" class="text-white">Impressum</a> |
+            <a href="news.php" class="text-white">News</a>
+                </p>
+            <p>&copy; 2025 ViennaLux GmbH. Alle Rechte vorbehalten.</p>
+        </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            fetch("status.php")
+                .then(response => response.json())
+                .then(data => {
+                    const nav = document.querySelector("nav .navbar-nav");
+                    nav.innerHTML = ""; // Bestehende Navigation löschen
+        
+                    if (data.loggedIn) {
+                        // Benutzer ist eingeloggt
+                        nav.innerHTML = `
+                            <li class="nav-item">
+                                <a class="nav-link" href="profil.php">Profil (${data.username})</a>
+                            </li>
+                             <li class="nav-item">
+                                <a class="nav-link" href="reservations.php">Reservieren</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="logout.php">Logout</a>
+                            </li>
+                        `;
+                    } else {
+                        // Benutzer ist nicht eingeloggt
+                        nav.innerHTML = `
+                            <li class="nav-item">
+                                <a class="nav-link" href="login_Pinar_Yalcin_Fazlioska_Enesa.html">Login</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="registration_Pinar_Yalcin_Fazlioska_Enesa.html">Registrierung</a>
+                            </li>
+                        `;
+                    }
+                });
+        });
+        </script>
+</body>
+</html>

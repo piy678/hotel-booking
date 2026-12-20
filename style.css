@@ -1,0 +1,263 @@
+/* Allgemeine Styling-Anpassungen */
+body {
+    background-color: #f4f4f9;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+.btn-primary {
+    background-color: #333 !important; /* Ändert die Hintergrundfarbe von Bootstrap-Buttons */
+    border-color: #333 !important; /* Ändert die Rahmenfarbe */
+}
+header h1 {
+    font-size: 2em; /* Vergrößert die Schrift der Überschrift */
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color: #fff; /* Weißer Text */
+    text-align: center; /* Zentriert die Überschrift */
+    margin-top: 20px;
+    position: relative; /* Relativ zur normalen Position, damit es vor dem Hintergrund ist */
+    z-index: 1;
+}
+
+/* Navigation Bar Styling */
+nav {
+    background-color: #e9dfdf60;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+nav ul {
+    list-style: none; /* Entfernt die Aufzählungspunkte */
+    padding: 0;
+    text-align: center; /* Zentriert die Navigationslinks */
+    position: relative;
+    z-index: 1; /* Navigation vor dem unscharfen Bild */
+}
+nav ul li a {
+    font-size: 1.5em; /* Vergrößert die Schrift der Navigationslinks */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(243, 244, 247); /* Weiße Schrift */
+    text-decoration: none; /* Entfernt die Unterstreichung */
+    padding: 10px 20px;
+    background-color: rgba(151, 63, 30, 0.477); /* Halbtransparentes Schwarz hinter den Links */
+    border-radius: 5px; /* Abrundung der Ecken */
+}
+/* Navigation-Styling */
+nav ul {
+    list-style: none; /* Entfernt die Aufzählungspunkte */
+    padding: 0;
+    text-align: center; /* Zentriert die Navigationslinks */
+    position: relative;
+    z-index: 1; /* Navigation vor dem unscharfen Bild */
+}
+
+nav ul li {
+    display: inline-block; /* Links nebeneinander anzeigen */
+    margin: 0 15px;
+}
+
+nav ul li a {
+    font-size: 1.5em; /* Vergrößert die Schrift der Navigationslinks */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(243, 244, 247); /* Weiße Schrift */
+    text-decoration: none; /* Entfernt die Unterstreichung */
+    padding: 10px 20px;
+    background-color: rgba(151, 63, 30, 0.477); /* Halbtransparentes Schwarz hinter den Links */
+    border-radius: 5px; /* Abrundung der Ecken */
+}
+
+nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.3); /* Helleres Hintergrund beim Hover */
+    transition: background-color 0.3s ease; /* Sanfter Übergang beim Hover */
+}
+
+nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.3); /* Helleres Hintergrund beim Hover */
+    transition: background-color 0.3s ease; /* Sanfter Übergang beim Hover */
+}
+
+nav a:hover {
+    color:   rgba(141, 109, 29, 0.8);
+    transition: color 0.3s ease;
+}
+
+/* Header Styling */
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #9fa05f;
+    color: white;
+}
+
+h1 {
+    font-size: 2em;
+    margin: 0;
+}
+
+/* Main Content Styling */
+main {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+section {
+    background-color: white;
+    width: 80%;
+    padding: 15px;
+    margin: 10px 0;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #333;
+}
+
+p {
+    font-size: 16px;
+}
+
+/* Styling für Links in Absätzen */
+a {
+    color: #0081cc;
+}
+
+a:hover { /*Das Pseudoklassen-Selektor :hover wird in CSS verwendet, 
+    um den Zustand eines Elements zu stylen, wenn sich der Mauszeiger darüber befindet. */
+    color: #ff9900;
+    text-decoration: underline;
+}
+body footer {
+    background-color: #3333339a;
+    color: white;
+    text-align: center;
+    padding: 5px 0;
+    margin: 0;
+    
+    width: 100%;
+    bottom: 0;
+    box-sizing: border-box;
+}
+
+
+/* Footer Styling */
+footer {
+    background-color: #3333338d;
+    color: white;
+    text-align: center;
+    padding: 5px 0;
+    margin: 0; /* Verhindert zusätzlichen Abstand */
+    position: relative;
+    left: 0; /* Setzt den linken Rand auf 0, um sicherzustellen, dass der Footer am linken Rand beginnt */
+    right: 0; /* Setzt den rechten Rand auf 0, um sicherzustellen, dass der Footer am rechten Rand endet */
+    width: 100%; /* Der Footer soll die gesamte Breite einnehmen */
+    bottom: 0;
+    box-sizing: border-box;
+    /* Footer bleibt unten */
+    position: relative; /* Kein Fixieren, aber immer sichtbar */
+
+}
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%; /* Stellt sicher, dass die Seite den ganzen Bildschirm einnimmt */
+}
+
+/* Mobile (bis 600px) */
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+        padding: 10px;
+    }
+    header h1 {
+        font-size: 1.5em;
+    }
+    nav ul li a {
+        font-size: 1em;
+        padding: 5px 10px;
+    }
+    main {
+        padding: 10px;
+    }
+    footer {
+        font-size: 20px;
+    }
+}
+
+/* Tablet (600px bis 900px) */
+@media (min-width: 601px) and (max-width: 900px) {
+    body {
+        font-size: 16px;
+        padding: 20px;
+    }
+    header h1 {
+        font-size: 2.5em;
+    }
+    nav ul li a {
+        font-size: 1.2em;
+        padding: 10px 15px;
+    }
+    main {
+        padding: 20px;
+    }
+    footer {
+        font-size: 14px;
+    }
+}
+
+/* Desktop (ab 901px) */
+@media (min-width: 901px) {
+    body {
+        font-size: 18px;
+        padding: 30px;
+    }
+    header h1 {
+        font-size: 4em;
+    }
+    nav ul li a {
+        font-size: 1.5em;
+        padding: 15px 20px;
+    }
+    main {
+        padding: 30px;
+    }
+    footer {
+        font-size: 16px;
+    }
+    .card {
+        background-color: rgba(255, 255, 255, 0.6); /* Weiß mit 60% Transparenz */
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Schatten für Kontrast */
+        border-radius: 8px; /* Runde Ecken für ein moderneres Design */
+    }
+    
+    .card-header {
+        background-color: rgba(141, 109, 29, 0.8); /* Ihre braune Farbe mit 80% Transparenz */
+        color: white;
+    }
+    .navbar {
+        box-shadow: none; /* Entfernt den Schatten */
+        border: none; /* Entfernt eventuelle Rahmen */
+    }
+    .navbar .nav-link {
+        padding: 0; /* Entfernt das zusätzliche Padding */
+        color: white; /* Weiße Schrift */
+        background: none; /* Kein Hintergrund */
+        text-decoration: none; /* Keine Unterstreichung */
+    }
+    
+    .navbar .nav-link:hover {
+        color: #ffcc00; /* Farbe beim Hover */
+        text-decoration: underline; /* Unterstreichung beim Hover */
+    }
+    
+}
